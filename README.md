@@ -11,18 +11,21 @@ Kecamatan mana yang penduduk per sekolahnya paling tinggi, dan apakah sekolah di
 Python, pandas, SQLite, Streamlit
 
 ## Cara Menjalankan
-pip install -r requirements.txt<br>
-python src/analisis_beban.py<br>
-python src/analisis_sql.py<br>
-streamlit run src/dashboard.py
+- pip install -r requirements.txt
+- python src/analisis_beban.py
+- python src/analisis_sql.py
+- streamlit run src/dashboard.py
 
 ## Dashboard
-- Penduduk per Sekolah
-![Dashboard](output/dashboard_penduduk_per_sekolah.jpeg)<br>
-- Murid per Sekolah
-![Dashboard](output/dashboard_murid_per_sekolah.jpeg)<br>
-- Murid per Guru
-![Dashboard](output/dashboard_murid_per_guru.jpeg)
+
+### Penduduk per Sekolah
+<img src="output/dashboard_penduduk_per_sekolah.jpeg" alt="Penduduk per sekolah" width="600">
+
+### Murid per Sekolah
+<img src="output/dashboard_murid_per_sekolah.jpeg" alt="Murid per sekolah" width="600">
+
+### Murid per Guru
+<img src="output/dashboard_murid_per_guru.jpeg" alt="Murid per guru" width="600">
 
 ## Temuan
 - Samarinda Ilir memiliki penduduk per sekolah tertinggi (34.710), tetapi murid per sekolah terendah (36).
