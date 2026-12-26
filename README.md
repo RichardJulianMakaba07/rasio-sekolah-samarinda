@@ -11,14 +11,17 @@ Kecamatan mana yang penduduk per sekolahnya paling tinggi, dan apakah sekolah di
 Python, pandas, SQLite, Streamlit
 
 ## Cara Menjalankan
-pip install -r requirements.txt
-python src/analisis_beban.py
-python src/analisis_sql.py
+pip install -r requirements.txt<br>
+python src/analisis_beban.py<br>
+python src/analisis_sql.py<br>
 streamlit run src/dashboard.py
 
 ## Dashboard
-![Dashboard](output/dashboard_penduduk_per_sekolah.jpeg)
-![Dashboard](output/dashboard_murid_per_sekolah.jpeg)
+- Penduduk per Sekolah
+![Dashboard](output/dashboard_penduduk_per_sekolah.jpeg)<br>
+- Murid per Sekolah
+![Dashboard](output/dashboard_murid_per_sekolah.jpeg)<br>
+- Murid per Guru
 ![Dashboard](output/dashboard_murid_per_guru.jpeg)
 
 ## Temuan
