@@ -16,6 +16,5 @@ pilihan = st.selectbox("Pilih ukuran", list(ukuran))
 kolom = ukuran[pilihan]
 
 st.bar_chart(data, x="kecamatan", y=kolom, horizontal=True, sort=f"-{kolom}")
-st.dataframe(data[["kecamatan", "jumlah_penduduk", "sekolah", "guru", "murid", kolom]],
-             hide_index=True)
+st.dataframe(data.sort_values(kolom, ascending=False)[["kecamatan", "jumlah_penduduk", "sekolah", "guru", "murid", kolom]],hide_index=True)
 st.caption("Data 2025. Penduduk mencakup semua umur.")
