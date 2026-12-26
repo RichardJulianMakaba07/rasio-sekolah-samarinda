@@ -5,7 +5,7 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parent.parent
 PROCESSED = ROOT / 'data' / 'processed'
 
-data = pd.read_csv(PROCESSED/'hasil.csv')
+data = pd.read_csv(PROCESSED/'akhir.csv')
 
 selatan = ["Samarinda Seberang", "Loa Janan Ilir", "Palaran"]
 wilayah = data[["kecamatan"]].copy()
@@ -18,8 +18,8 @@ wilayah.to_sql("wilayah", conn, if_exists="replace", index=False)
 query = """
 SELECT w.sisi,
        SUM(s.jumlah_penduduk) AS penduduk,
-       SUM(s.jumlah_sekolah) AS sekolah,
-       ROUND(1.0 * SUM(s.jumlah_penduduk) / SUM(s.jumlah_sekolah)) AS rasio
+       SUM(s.sekolah) AS sekolah,
+       ROUND(1.0 * SUM(s.jumlah_penduduk) / SUM(s.sekolah)) AS rasio
 FROM sekolah_penduduk AS s
 JOIN wilayah AS w ON s.kecamatan = w.kecamatan
 GROUP BY w.sisi
